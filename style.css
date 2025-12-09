@@ -1,0 +1,753 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0)), url(./logo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.navbar{
+width: 85%;
+display: flex;
+position: relative;
+padding: 36px 0px;
+justify-content: space-between;
+align-items: center;
+margin: auto;
+}
+.logo{
+    width: 120px;
+}
+.ul{
+    /* font-size: 25px; */
+    color: rgba(255, 255, 255, 0.744);
+    list-style-type: none;
+    display: flex;
+    gap: 130px;
+}
+li a{
+text-decoration: none;
+color: rgba(255, 255, 255, 0.789);
+font-size: 30px;
+}
+.content{
+    width: 500px;
+position: absolute;
+top: 48%;
+transform: translateY(-50%);
+text-align: start;
+color: rgba(255, 255, 255, 0.708);
+margin-left: 70px;
+}
+.content h1{
+    font-size: 40px;
+    margin-top: 150px;
+}
+.content p{
+    font-size: 25px;
+    font-weight: 600;
+    margin: 20px;
+}
+#order{
+    width: 170px;
+    padding: 16px 0;
+    margin: 20px 10px;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 30px;
+    background-color: rgba(128, 128, 128, 0.384);
+    color: rgb(205, 198, 198);
+    border: 3px solid white;
+    transition: all 1s;
+}
+#order:hover{
+    width: 180px;
+    padding: 16px 0;
+    margin: 20px 10px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: gray;
+    color: white;
+    border: 3px solid white;
+    transition: all 1s;
+    cursor: pointer;
+}
+
+
+
+/* 2-qism */
+
+.card-section{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgb(61, 59, 59), rgb(45, 44, 44));
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+.card-container{
+display: grid;
+grid-template-columns: repeat(4, 50px);
+}
+.card{
+    width: 320px;
+    height: 470px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./card11.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transition: all 0.9s;
+    color: white;
+    border-radius: 25px;
+    border: 3px solid white;
+}
+.card-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    text-align: center;
+    color: transparent;
+}
+.card-text p{
+    padding: 10px 24px;
+    text-align: justify;
+    line-height: 1;
+   color: transparent;
+    transition: all 1s;
+    text-align: center;
+}
+.card-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-buttons button{
+    width: 135px;
+    padding: 10px 10px;
+    border-color: white;
+    border: 2px solid gray;
+    border-radius: 25px;
+    color: gray;
+}
+.card:hover{
+background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./card12.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+transform: scale(1.02);
+transition: all 0.9s;
+}
+.card:hover .card-text {
+    color: white;
+    transition: all 0.9s;
+}
+.card-buttons button:hover{
+    width: 140px;
+    padding: 10px 10px;
+    border-color: white;
+    border: 2px solid white;
+    border-radius: 35px;
+    color: white;
+    background-color: rgba(128, 128, 128, 0.541);
+}
+
+
+/* 2-card */
+
+.card2{
+    width: 320px;
+    height: 470px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./card21.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transition: all 0.9s;
+    color: gainsboro;
+    border-radius: 25px;
+    border: 3px solid white;
+    margin-left: 300px;
+}
+.card-text2{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    text-align: center;
+}
+.card-text2 p{
+    padding: 10px 24px;
+    text-align: justify;
+    line-height: 1;
+    color: transparent;
+    transition: all 1s;
+    text-align: center;
+}
+.card-buttons2{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-buttons2 button{
+    width: 135px;
+    padding: 10px 10px;
+    border-color: white;
+    border: 2px solid gray;
+    border-radius: 25px;
+    color: gray;
+}
+.card2:hover{
+background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./2card2.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+transform: scale(1.02);
+transition: all 0.9s;
+}
+.card2:hover .card-text2 p{
+    color: white;
+    transition: all 0.9s;
+}
+.card-buttons2 button:hover{
+    width: 140px;
+    padding: 10px 10px;
+    border-color: white;
+    border: 2px solid white;
+    border-radius: 35px;
+    color: white;
+    background-color: rgba(128, 128, 128, 0.559);
+}
+
+/* 3-card */
+
+
+.card3{
+    width: 320px;
+    height: 470px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./3card1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transition: all 0.9s;
+    color: gainsboro;
+    border-radius: 25px;
+    border: 3px solid white;
+    margin-left: 300px;
+    margin-left: 600px;
+}
+.card-text3{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    text-align: center;
+}
+.card-text3 p{
+    padding: 10px 24px;
+    text-align: justify;
+    line-height: 1;
+    color: transparent;
+    transition: all 1s;
+    text-align: center;
+}
+.card-buttons3{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-buttons3 button{
+    width: 135px;
+    padding: 10px 10px;
+    border-color: white;
+    border: 2px solid gray;
+    border-radius: 25px;
+    color: gray;
+}
+.card3:hover{
+background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./3card2.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+transform: scale(1.02);
+transition: all 0.9s;
+}
+.card3:hover .card-text3 p{
+    color: white;
+    transition: all 0.9s;
+}
+.card-buttons3 button:hover{
+    width: 140px;
+    padding: 10px 10px;
+    border-color: white;
+    border: 2px solid white;
+    border-radius: 35px;
+    color: white;
+    background-color: rgba(128, 128, 128, 0.559);
+}
+
+/* 4-card */
+
+.card4{
+    width: 320px;
+    height: 470px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./4card1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transition: all 0.9s;
+    color: gainsboro;
+    border-radius: 25px;
+    border: 3px solid white;
+    margin-left: 300px;
+    margin-left: 900px;
+}
+.card-text4{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    text-align: center;
+}
+.card-text4 p{
+    padding: 10px 24px;
+    text-align: justify;
+    line-height: 1;
+    color: transparent;
+    transition: all 1s;
+    text-align: center;
+}
+.card-buttons4{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-buttons4 button{
+    width: 135px;
+    padding: 10px 10px;
+    border-color: white;
+    border: 2px solid gray;
+    border-radius: 25px;
+    color: gray;
+}
+.card4:hover{
+background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./4card2.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+transform: scale(1.02);
+transition: all 0.9s;
+}
+.card4:hover .card-text4 p{
+    color: white;
+    transition: all 0.9s;
+}
+.card-buttons4 button:hover{
+    width: 140px;
+    padding: 10px 10px;
+    border-color: white;
+    border: 2px solid white;
+    border-radius: 35px;
+    color: white;
+    background-color: rgba(128, 128, 128, 0.559);
+}
+.help{
+    width: 100%;
+    height: 100px;
+}
+ @media(max-width: 576px){
+    .banner{
+        width: 576px;
+        height: 100vh;
+        background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0)), url(./logo.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+    .navbar{
+    width: 576px;
+    display: flex;
+    position: relative;
+    justify-content: start;
+    margin: auto;
+    }
+    .logo{
+        width: 120px;
+        margin-left: 35px;
+    }
+    .ul{
+        color: rgba(255, 255, 255, 0.744);
+        list-style-type: none;
+        display: flex;
+        gap: 24px;
+    }
+    li a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.789);
+    font-size: 23px;
+    }
+    .content{
+    width: 500px;
+    position: absolute;
+    top: 48%;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.708);
+    margin-left: 30px;
+    }
+    .content h1{
+        font-size: 40px;
+        margin-top: 150px;
+    }
+    .content p{
+        font-size: 25px;
+        font-weight: 600;
+        margin: 20px;
+    }
+    #order{
+        width: 170px;
+        padding: 16px 0;
+        margin: 20px 10px;
+        font-weight: bold;
+        font-size: 18px;
+        border-radius: 30px;
+        background-color: rgba(128, 128, 128, 0.384);
+        color: rgb(205, 198, 198);
+        border: 3px solid white;
+        transition: all 1s;
+    }
+    #order:hover{
+        width: 180px;
+        padding: 16px 0;
+        margin: 20px 10px;
+        font-weight: bold;
+        font-size: 20px;
+        border-radius: 30px;
+        background-color: gray;
+        color: white;
+        border: 3px solid white;
+        transition: all 1s;
+        cursor: pointer;
+    }
+    
+    
+    
+    /* 2-qism */
+    
+    .card-section{
+        width: 576px;
+        height: 1080px;
+        background-image: linear-gradient(rgb(61, 59, 59), rgb(45, 44, 44));
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    
+    }
+    .card-container{
+    display: grid;
+    grid-template-columns: repeat(2, 10px);
+    }
+    .card{
+        width: 220px;
+        height: 370px;
+        background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./card11.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        transition: all 0.9s;
+        color: white;
+        border-radius: 25px;
+        border: 3px solid white;
+        margin-left: 25px;
+    }
+    .card-text{
+        width: 100%;
+        height: 70%;
+        display: flex;
+        align-items: center;
+        font-size: 18px;
+        text-align: center;
+        color: transparent;
+    }
+    .card-text p{
+        padding: 10px 24px;
+        text-align: justify;
+        line-height: 1;
+       color: transparent;
+        transition: all 1s;
+        text-align: center;
+    }
+    .card-buttons{
+        width: 100%;
+        height: 30%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+    .card-buttons button{
+        width: 135px;
+        padding: 10px 10px;
+        border-color: white;
+        border: 2px solid gray;
+        border-radius: 25px;
+        color: gray;
+    }
+    .card:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./card12.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+    }
+    .card:hover .card-text {
+        color: white;
+        transition: all 0.9s;
+    }
+    .card-buttons button:hover{
+        width: 140px;
+        padding: 10px 10px;
+        border-color: white;
+        border: 2px solid white;
+        border-radius: 35px;
+        color: white;
+        background-color: rgba(128, 128, 128, 0.541);
+    }
+    
+    
+    /* 2-card */
+    
+    .card2{
+        width: 220px;
+        height: 370px;
+        background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./card21.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        transition: all 0.9s;
+        color: gainsboro;
+        border-radius: 25px;
+        border: 3px solid white;
+        margin-left: 300px;
+    }
+    .card-text2{
+        width: 100%;
+        height: 70%;
+        display: flex;
+        align-items: center;
+        font-size: 18px;
+        text-align: center;
+    }
+    .card-text2 p{
+        padding: 10px 24px;
+        text-align: justify;
+        line-height: 1;
+        color: transparent;
+        transition: all 1s;
+        text-align: center;
+    }
+    .card-buttons2{
+        width: 100%;
+        height: 30%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+    .card-buttons2 button{
+        width: 135px;
+        padding: 10px 10px;
+        border-color: white;
+        border: 2px solid gray;
+        border-radius: 25px;
+        color: gray;
+    }
+    .card2:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./2card2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+    }
+    .card2:hover .card-text2 p{
+        color: white;
+        transition: all 0.9s;
+    }
+    .card-buttons2 button:hover{
+        width: 140px;
+        padding: 10px 10px;
+        border-color: white;
+        border: 2px solid white;
+        border-radius: 35px;
+        color: white;
+        background-color: rgba(128, 128, 128, 0.559);
+    }
+    
+    /* 3-card */
+    
+    
+    .card3{
+        width: 220px;
+        height: 370px;
+        background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./3card1.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        transition: all 0.9s;
+        color: gainsboro;
+        border-radius: 25px;
+        border: 3px solid white;
+        margin-left: 25px;
+        margin-top: 50px;
+    }
+    .card-text3{
+        width: 100%;
+        height: 70%;
+        display: flex;
+        align-items: center;
+        font-size: 18px;
+        text-align: center;
+    }
+    .card-text3 p{
+        padding: 10px 24px;
+        text-align: justify;
+        line-height: 1;
+        color: transparent;
+        transition: all 1s;
+        text-align: center;
+    }
+    .card-buttons3{
+        width: 100%;
+        height: 30%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+    .card-buttons3 button{
+        width: 135px;
+        padding: 10px 10px;
+        border-color: white;
+        border: 2px solid gray;
+        border-radius: 25px;
+        color: gray;
+    }
+    .card3:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./3card2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+    }
+    .card3:hover .card-text3 p{
+        color: white;
+        transition: all 0.9s;
+    }
+    .card-buttons3 button:hover{
+        width: 140px;
+        padding: 10px 10px;
+        border-color: white;
+        border: 2px solid white;
+        border-radius: 35px;
+        color: white;
+        background-color: rgba(128, 128, 128, 0.559);
+    }
+    
+    /* 4-card */
+    
+    .card4{
+        width: 220px;
+        height: 370px;
+        background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./4card1.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        transition: all 0.9s;
+        color: gainsboro;
+        border-radius: 25px;
+        border: 3px solid white;
+        margin-left: 300px;
+        margin-top: 50px;
+    }
+    .card-text4{
+        width: 100%;
+        height: 70%;
+        display: flex;
+        align-items: center;
+        font-size: 18px;
+        text-align: center;
+    }
+    .card-text4 p{
+        padding: 10px 24px;
+        text-align: justify;
+        line-height: 1;
+        color: transparent;
+        transition: all 1s;
+        text-align: center;
+    }
+    .card-buttons4{
+        width: 100%;
+        height: 30%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+    .card-buttons4 button{
+        width: 135px;
+        padding: 10px 10px;
+        border-color: white;
+        border: 2px solid gray;
+        border-radius: 25px;
+        color: gray;
+    }
+    .card4:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(./4card2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+    }
+    .card4:hover .card-text4 p{
+        color: white;
+        transition: all 0.9s;
+    }
+    .card-buttons4 button:hover{
+        width: 140px;
+        padding: 10px 10px;
+        border-color: white;
+        border: 2px solid white;
+        border-radius: 35px;
+        color: white;
+        background-color: rgba(128, 128, 128, 0.559);
+    }
+    .help{
+        width: 100%;
+        height: 100px;
+    }
+ }
